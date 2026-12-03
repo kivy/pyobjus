@@ -122,6 +122,7 @@ setup(
     ],
     license_expression='MIT',
     license_files=['LICENSE'],
+    python_requires='>=3.11',
     cmdclass={'build_ext': PyObjusBuildExt},
     ext_modules=[
         Extension(
@@ -144,11 +145,11 @@ setup(
         'Natural Language :: English',
         'Operating System :: MacOS',
         'Operating System :: iOS',
-        'Programming Language :: Python :: 3.10',
         'Programming Language :: Python :: 3.11',
         'Programming Language :: Python :: 3.12',
         'Programming Language :: Python :: 3.13',
         'Programming Language :: Python :: 3.14',
+        'Programming Language :: Python :: 3.15',
         'Topic :: Software Development :: Libraries :: Application Frameworks'
     ],
 )
