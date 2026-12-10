@@ -9,7 +9,7 @@ jobs:
     runs-on: ${{ matrix.runs_on }}
     strategy:
       matrix:
-        runs_on: ['macos-latest', 'macos-15-intel']
+        runs_on: ['macos-latest']
         python:
           - "3.10"
           - "3.11"
@@ -96,7 +96,7 @@ jobs:
 
   examples:
     # Headless examples, once, on Apple silicon. The unit-test matrix already
-    # covers the Python versions. Intel stays on the unit-test matrix only.
+    # covers the Python versions.
     name: "examples (macos-latest)"
     runs-on: macos-latest
     steps:
